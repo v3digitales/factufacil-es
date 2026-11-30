@@ -1,8 +1,8 @@
 ﻿(() => {
   'use strict';
 
-  // Pon aquí tu enlace real de Gumroad o Stripe Payment Link para redirigir directamente al checkout
-  const PRO_CHECKOUT_URL = "#proximamente";
+  // Enlace oficial de pago y apoyo en Ko-fi (v3digitales)
+  const PRO_CHECKOUT_URL = "https://ko-fi.com/v3digitales";
   const PROMO_CODE = 'FACTU2026';
 
   const STORAGE_KEYS = {
